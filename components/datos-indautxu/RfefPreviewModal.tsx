@@ -842,7 +842,7 @@ export function RfefPreviewModal({
                       <div className="flex items-center justify-between">
                         <h3 className="text-xs font-bold uppercase tracking-wider text-slate-300 flex items-center gap-2">
                           <Layers className="w-4 h-4 text-slate-400" />
-                          Comparativa Athletic IA (public.matches) ↔ RFEF Oficial
+                          Comparativa Indautxu 26-27 (public.matches) ↔ RFEF Oficial
                         </h3>
                         <span className="text-[11px] text-slate-500 font-mono">
                           UUID: {data.comparisonWithDb.dbMatchId ? data.comparisonWithDb.dbMatchId.substring(0, 8) + '...' : 'N/D'}
@@ -854,7 +854,7 @@ export function RfefPreviewModal({
                           <thead>
                             <tr className="border-b border-slate-800 text-slate-400 font-medium">
                               <th className="py-2 px-2">Parámetro</th>
-                              <th className="py-2 px-2">Athletic IA (BD Actual)</th>
+                              <th className="py-2 px-2">Indautxu 26-27 (BD Actual)</th>
                               <th className="py-2 px-2">RFEF (Oficial)</th>
                               <th className="py-2 px-2 text-right">Estado</th>
                             </tr>

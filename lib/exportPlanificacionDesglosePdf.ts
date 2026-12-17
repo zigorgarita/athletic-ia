@@ -89,7 +89,7 @@ function renderAllFooters(doc: jsPDF, fecha: string): void {
     doc.setFontSize(7.5);
     doc.setTextColor(...SLATE_MUTED);
     doc.text(
-      `Athletic IA · SD Indautxu Juvenil DH 26/27 | Sesión ${fecha} | Desglose generado desde PDF original`,
+      `Indautxu 26-27 · SD Indautxu Juvenil DH 26/27 | Sesión ${fecha} | Desglose generado desde PDF original`,
       MARGIN,
       footerY + 4
     );

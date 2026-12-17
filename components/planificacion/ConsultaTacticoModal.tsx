@@ -247,7 +247,7 @@ export function ConsultaTacticoModal({
 
         {/* Pie del Modal con Advertencia Metodológica */}
         <div className="px-6 py-3 bg-slate-950/80 border-t border-slate-800/80 flex items-center justify-between text-[10px] text-slate-500">
-          <span>Principio Athletic IA: DOCUMENTADO ≠ EJECUTADO_CONFIRMADO · Cero invención.</span>
+          <span>Principio Indautxu 26-27: DOCUMENTADO ≠ EJECUTADO_CONFIRMADO · Cero invención.</span>
           <button
             onClick={onClose}
             className="px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold transition-colors"

@@ -97,7 +97,7 @@ export async function POST(req: NextRequest) {
       if (!isEditorCookie && !isEditorCredentials) {
         return NextResponse.json(
           {
-            error: 'Acceso denegado: La ingesta de datos oficiales de la RFEF requiere que Athletic IA esté en Modo Edición autorizado.',
+            error: 'Acceso denegado: La ingesta de datos oficiales de la RFEF requiere que Indautxu 26-27 esté en Modo Edición autorizado.',
           },
           { status: 403 }
         );

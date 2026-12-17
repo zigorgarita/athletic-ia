@@ -338,7 +338,7 @@ export function QuieroEntrenarRecomendador({
         <div className="p-6 bg-amber-950/30 border border-amber-800/40 rounded-2xl text-amber-200 space-y-2">
           <div className="flex items-center gap-2 font-bold text-amber-300 text-sm">
             <Info className="w-4 h-4 text-amber-400 shrink-0" />
-            Catálogo Oficial de Athletic IA
+            Catálogo Oficial de Indautxu 26-27
           </div>
           <p className="text-xs text-amber-300/90 leading-relaxed">
             Este concepto forma parte del catálogo oficial, pero todavía no tiene tareas aprobadas en la Biblioteca.

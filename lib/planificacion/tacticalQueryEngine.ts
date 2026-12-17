@@ -332,7 +332,7 @@ function handleTwoConceptsComparison(
       tipo: 'no_data',
       preguntaOriginal: query,
       intencionDetectada: `Comparativa de conceptos en ${labelPeriodo}`,
-      respuesta: `No hay registros documentados ni reutilizaciones en ${labelPeriodo} en Athletic IA.`
+      respuesta: `No hay registros documentados ni reutilizaciones en ${labelPeriodo} en Indautxu 26-27.`
     };
   }
 
@@ -349,7 +349,7 @@ function handleTwoConceptsComparison(
         ultimaFechaFormateada: 'sin registro',
         origenTexto: 'no canónico',
         isCanonical: false,
-        linea: `• "${raw}" — No figura como concepto canónico en el catálogo oficial de 63 conceptos de Athletic IA. Para mantener el rigor metodológico no se asumen equivalencias automáticas sin confirmación; por favor, especifica un concepto canónico oficial (ej. Ataque Posicional, Estructura de Juego, etc.).`
+        linea: `• "${raw}" — No figura como concepto canónico en el catálogo oficial de 63 conceptos de Indautxu 26-27. Para mantener el rigor metodológico no se asumen equivalencias automáticas sin confirmación; por favor, especifica un concepto canónico oficial (ej. Ataque Posicional, Estructura de Juego, etc.).`
       };
     }
 
@@ -413,7 +413,7 @@ function handleTwoConceptsComparison(
   const allNonCanonical = !eval1.isCanonical && !eval2.isCanonical;
 
   const lineas: string[] = [];
-  lineas.push(`En ${labelPeriodo} constan ${totalSesiones} sesiones con registro en Athletic IA.\n`);
+  lineas.push(`En ${labelPeriodo} constan ${totalSesiones} sesiones con registro en Indautxu 26-27.\n`);
   lineas.push(`Comparativa de conceptos solicitada:`);
   lineas.push(eval1.linea);
   lineas.push(eval2.linea);
@@ -492,7 +492,7 @@ function handleRankingAndPercentages(
       tipo: 'no_data',
       preguntaOriginal: query,
       intencionDetectada: `Distribución táctica en ${labelPeriodo}`,
-      respuesta: `No hay registros documentados ni reutilizaciones en ${labelPeriodo} en Athletic IA.`
+      respuesta: `No hay registros documentados ni reutilizaciones en ${labelPeriodo} en Indautxu 26-27.`
     };
   }
 
@@ -629,7 +629,7 @@ export function executeTacticalQuery(
       tipo: 'unsupported',
       preguntaOriginal: query,
       intencionDetectada: 'Causalidad o juicio subjetivo de partido',
-      respuesta: 'Athletic IA no realiza deducciones de causalidad deportiva abierta ni juicios subjetivos. Los datos registrados reflejan qué tareas y conceptos se trabajaron de forma objetiva.'
+      respuesta: 'Indautxu 26-27 no realiza deducciones de causalidad deportiva abierta ni juicios subjetivos. Los datos registrados reflejan qué tareas y conceptos se trabajaron de forma objetiva.'
     };
   }
 
@@ -697,7 +697,7 @@ export function executeTacticalQuery(
         tipo: 'clarification',
         preguntaOriginal: query,
         intencionDetectada: `Concepto no reconocido ("${singleCandidate}")`,
-        respuesta: `El término "${singleCandidate}" no figura como concepto canónico en el catálogo oficial de 63 conceptos de Athletic IA. Para preservar el rigor metodológico no se asumen equivalencias automáticas sin confirmación; por favor, formula la consulta indicando un concepto canónico oficial (ej. Ataque Posicional, Estructura de Juego, Salida de Balón, etc.).`,
+        respuesta: `El término "${singleCandidate}" no figura como concepto canónico en el catálogo oficial de 63 conceptos de Indautxu 26-27. Para preservar el rigor metodológico no se asumen equivalencias automáticas sin confirmación; por favor, formula la consulta indicando un concepto canónico oficial (ej. Ataque Posicional, Estructura de Juego, Salida de Balón, etc.).`,
         detalles: [
           { etiqueta: 'Término consultado', valor: singleCandidate },
           { etiqueta: 'Catálogo oficial', valor: '63 conceptos canónicos' },
@@ -733,7 +733,7 @@ export function executeTacticalQuery(
         tipo: 'no_data',
         preguntaOriginal: query,
         intencionDetectada: `Trabajo previo a J${match.jornada} ${match.rival}`,
-        respuesta: `No hay registros documentados ni reutilizaciones que coincidan con la preparación de la Jornada ${match.jornada} vs ${match.rival} en Athletic IA.`
+        respuesta: `No hay registros documentados ni reutilizaciones que coincidan con la preparación de la Jornada ${match.jornada} vs ${match.rival} en Indautxu 26-27.`
       };
     }
 
@@ -807,7 +807,7 @@ export function executeTacticalQuery(
         tipo: 'no_data',
         preguntaOriginal: query,
         intencionDetectada: `Conceptos trabajados en ${detectedMdTag}`,
-        respuesta: `No hay registros documentados ni reutilizaciones clasificadas en ${detectedMdTag} en Athletic IA.`
+        respuesta: `No hay registros documentados ni reutilizaciones clasificadas en ${detectedMdTag} en Indautxu 26-27.`
       };
     }
 
@@ -863,7 +863,7 @@ export function executeTacticalQuery(
         tipo: 'success',
         preguntaOriginal: query,
         intencionDetectada: `Estado de ${detectedConcept}`,
-        respuesta: `El concepto "${detectedConcept}" forma parte del catálogo oficial de 63 conceptos canónicos de Athletic IA, pero actualmente no dispone de tareas aprobadas en la Biblioteca ni cuenta con registros en la temporada.`,
+        respuesta: `El concepto "${detectedConcept}" forma parte del catálogo oficial de 63 conceptos canónicos de Indautxu 26-27, pero actualmente no dispone de tareas aprobadas en la Biblioteca ni cuenta con registros en la temporada.`,
         trazabilidad: {
           sesionesCount: 0,
           tareasCount: 0,
@@ -1064,7 +1064,7 @@ export function executeTacticalQuery(
         tipo: 'no_data',
         preguntaOriginal: query,
         intencionDetectada: `Resumen de entrenamiento en ${labelPeriodo}`,
-        respuesta: `No hay registros documentados ni reutilizaciones en ${labelPeriodo} en Athletic IA.`
+        respuesta: `No hay registros documentados ni reutilizaciones en ${labelPeriodo} en Indautxu 26-27.`
       };
     }
 
@@ -1147,7 +1147,7 @@ export function executeTacticalQuery(
     tipo: 'no_data',
     preguntaOriginal: query,
     intencionDetectada: 'Consulta no categorizada en catálogo estructurado',
-    respuesta: 'No hay datos suficientes para responder con fiabilidad a esta consulta en Athletic IA. Prueba consultando por un concepto oficial, una jornada concreta (ej. J2 Santutxu), un día de microciclo (ej. MD-2) o un periodo temporal.',
+    respuesta: 'No hay datos suficientes para responder con fiabilidad a esta consulta en Indautxu 26-27. Prueba consultando por un concepto oficial, una jornada concreta (ej. J2 Santutxu), un día de microciclo (ej. MD-2) o un periodo temporal.',
     sugerencias: [
       '¿Qué hemos entrenado los últimos 15 días?',
       '¿Qué conceptos no aparecen en los últimos 30 días?',

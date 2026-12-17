@@ -462,7 +462,7 @@ export function PdfSessionAnalyzer({ pdfUrl, sessionId, sessionDate }: PdfSessio
       {!result && !error && (
         <div className="p-4 rounded-xl bg-slate-900/40 border border-slate-800 space-y-3">
           <p className="text-[10px] text-slate-400 leading-relaxed">
-            Athletic IA intentará desglosar el PDF de esta sesión en tareas estructuradas. El análisis es únicamente visual — no se guardará ningún dato.
+            Indautxu 26-27 intentará desglosar el PDF de esta sesión en tareas estructuradas. El análisis es únicamente visual — no se guardará ningún dato.
           </p>
           <div className="flex items-center gap-3">
             <button

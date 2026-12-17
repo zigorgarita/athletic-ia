@@ -1324,7 +1324,7 @@ export function GPSClient() {
             </div>
 
             <p className="text-xs text-slate-400 mb-2">
-              Empareja las columnas del archivo del preparador físico con los indicadores de Athletic IA.
+              Empareja las columnas del archivo del preparador físico con los indicadores de Indautxu 26-27.
             </p>
 
             <div className="space-y-3 max-h-[300px] overflow-y-auto pr-1">
