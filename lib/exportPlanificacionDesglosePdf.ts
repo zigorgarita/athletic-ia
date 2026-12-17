@@ -503,8 +503,8 @@ export function exportPlanificacionDesglosePdf(options: ExportPlanificacionDesgl
   // 6. Pie de página en todas las páginas generadas
   renderAllFooters(doc, fecha);
 
-  // 7. Nombre canónico del archivo: YYYY-MM-DD - Desglose Athletic IA.pdf
-  const fileName = `${fecha} - Desglose Athletic IA.pdf`;
+  // 7. Nombre canónico del archivo: YYYY-MM-DD - Desglose Indautxu 26-27.pdf
+  const fileName = `${fecha} - Desglose Indautxu 26-27.pdf`;
 
   if (action === 'preview') {
     if (typeof window !== 'undefined') {

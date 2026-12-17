@@ -214,7 +214,7 @@ export async function exportMatchToPdf(data: DieLigenMatchReportData): Promise<v
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(SZ_TINY);
   doc.setTextColor(MUTED_TEXT);
-  doc.text('SD INDAUTXU JUVENIL A  ·  DIVISIÓN DE HONOR  ·  ATHLETIC CLUB IA', MARGIN, ctx.y + 11);
+  doc.text('SD INDAUTXU JUVENIL A  ·  DIVISIÓN DE HONOR  ·  TEMPORADA 26/27', MARGIN, ctx.y + 11);
 
   ctx.y += 16;
 

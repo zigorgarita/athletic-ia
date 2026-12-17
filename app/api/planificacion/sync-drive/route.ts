@@ -143,7 +143,7 @@ async function attachSha256Metadata(accessToken: string, fileId: string, hash: s
 }
 
 /**
- * Guarda los metadatos de hash lógico estable en Drive (para Desglose Athletic IA).
+ * Guarda los metadatos de hash lógico estable en Drive (para Desglose Indautxu 26-27).
  */
 async function attachDesgloseMetadata(accessToken: string, fileId: string, logicalHash: string): Promise<void> {
   try {
@@ -355,7 +355,7 @@ export async function POST(req: Request) {
       .update(stableStringify(desglosePayload))
       .digest('hex');
 
-    const baseDesgloseName = `${fecha} - Desglose Athletic IA.pdf`;
+    const baseDesgloseName = `${fecha} - Desglose Indautxu 26-27.pdf`;
 
     // B. Comprobar si ya existe un archivo con exactamente este desglose_hash
     const identicalByHash = existingFiles.find(f => {
@@ -379,7 +379,7 @@ export async function POST(req: Request) {
       // Si ya existe un archivo de desglose para esta sesión y aún no tenía desglose_hash grabado,
       // adoptamos el archivo asociándole el hash lógico mediante PATCH, evitando crear un duplicado superfluo.
       const candidateLegacy = existingFiles
-        .filter(f => f.name.includes(`${fecha} - Desglose Athletic IA`))
+        .filter(f => f.name.includes(`${fecha} - Desglose Indautxu 26-27`) || f.name.includes(`${fecha} - Desglose Athletic IA`))
         .sort((a, b) => b.name.localeCompare(a.name))[0];
 
       const legacyHasDifferentHash =
@@ -425,10 +425,10 @@ export async function POST(req: Request) {
     }
   } catch (desgloseErr: unknown) {
     const msg = desgloseErr instanceof Error ? desgloseErr.message : String(desgloseErr);
-    console.error('[sync-drive] Error procesando Desglose Athletic IA:', msg);
+    console.error('[sync-drive] Error procesando Desglose Indautxu 26-27:', msg);
     desgloseResult = {
       status: 'failed',
-      fileName: `${fecha} - Desglose Athletic IA.pdf`,
+      fileName: `${fecha} - Desglose Indautxu 26-27.pdf`,
       error: msg,
     };
   }

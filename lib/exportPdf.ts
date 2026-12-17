@@ -192,7 +192,7 @@ export async function exportToPDF(config: ExportConfig): Promise<void> {
     doc.setTextColor(TEXT_MUTED);
     const dateStr = new Date().toLocaleDateString('es-ES', { day: '2-digit', month: '2-digit', year: 'numeric' });
     doc.text(`Generado: ${dateStr}`, MARGIN, PAGE_H - 4);
-    doc.text('Athletic Club Indautxu · Temporada 26/27', PAGE_W - MARGIN, PAGE_H - 4, { align: 'right' });
+    doc.text('SD Indautxu Juvenil DH · Temporada 26/27', PAGE_W - MARGIN, PAGE_H - 4, { align: 'right' });
 
     // ── Página 2: Probable XI Rival (Solo si hasRivalBoard es true y existe el contenedor) ──
     if (config.hasRivalBoard && config.rivalFieldElementId) {
@@ -291,7 +291,7 @@ export async function exportToPDF(config: ExportConfig): Promise<void> {
           doc.setFontSize(6);
           doc.setTextColor(TEXT_MUTED);
           doc.text(`Generado: ${dateStr}`, MARGIN, PAGE_H - 4);
-          doc.text('Athletic Club Indautxu · Temporada 26/27', PAGE_W - MARGIN, PAGE_H - 4, { align: 'right' });
+          doc.text('SD Indautxu Juvenil DH · Temporada 26/27', PAGE_W - MARGIN, PAGE_H - 4, { align: 'right' });
         }
       }
     }
@@ -383,7 +383,7 @@ export async function exportToPDF(config: ExportConfig): Promise<void> {
     doc.setTextColor(TEXT_MUTED);
     const dateStr = new Date().toLocaleDateString('es-ES', { day: '2-digit', month: '2-digit', year: 'numeric' });
     doc.text(`Generado: ${dateStr}`, MARGIN, PAGE_H - 4);
-    doc.text('Athletic Club Indautxu · Temporada 26/27', PAGE_W - MARGIN, PAGE_H - 4, { align: 'right' });
+    doc.text('SD Indautxu Juvenil DH · Temporada 26/27', PAGE_W - MARGIN, PAGE_H - 4, { align: 'right' });
   }
 
   // 3. Save
@@ -582,7 +582,7 @@ export async function exportABPPlanToPDF(config: ABPPlanExportConfig): Promise<v
       doc.setTextColor(TEXT_MUTED);
       const dateStr = new Date().toLocaleDateString('es-ES', { day: '2-digit', month: '2-digit', year: 'numeric' });
       doc.text(`Generado: ${dateStr}`, MARGIN, PAGE_H - 4);
-      doc.text('Athletic Club Indautxu · Temporada 26/27', PAGE_W - MARGIN, PAGE_H - 4, { align: 'right' });
+      doc.text('SD Indautxu Juvenil DH · Temporada 26/27', PAGE_W - MARGIN, PAGE_H - 4, { align: 'right' });
     }
 
     doc.save(config.filename);

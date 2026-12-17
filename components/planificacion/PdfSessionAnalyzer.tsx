@@ -538,10 +538,10 @@ export function PdfSessionAnalyzer({ pdfUrl, sessionId, sessionDate }: PdfSessio
               </div>
               <div>
                 <p className="text-xs font-black text-slate-100">
-                  Desglose Athletic IA
+                  Desglose Indautxu 26-27
                 </p>
                 <p className="text-[9px] text-slate-400 font-mono">
-                  {fechaEfectiva} - Desglose Athletic IA.pdf
+                  {fechaEfectiva} - Desglose Indautxu 26-27.pdf
                 </p>
               </div>
             </div>
@@ -621,7 +621,7 @@ export function PdfSessionAnalyzer({ pdfUrl, sessionId, sessionDate }: PdfSessio
                       ? 'bg-slate-800 text-slate-500 cursor-not-allowed border border-slate-700'
                       : 'bg-sky-500/20 hover:bg-sky-500/30 text-sky-300 border border-sky-500/40'
                   }`}
-                  title="Archivar PDF original y Desglose Athletic IA en Google Drive"
+                  title="Archivar PDF original y Desglose Indautxu 26-27 en Google Drive"
                 >
                   {driveSyncing ? (
                     <>
@@ -684,10 +684,10 @@ export function PdfSessionAnalyzer({ pdfUrl, sessionId, sessionDate }: PdfSessio
                     </div>
                   </div>
 
-                  {/* Archivo 2: Desglose Athletic IA */}
+                  {/* Archivo 2: Desglose Indautxu 26-27 */}
                   <div className="p-2 rounded-lg bg-slate-950 border border-slate-850 flex items-start justify-between gap-2">
                     <div className="space-y-0.5 min-w-0">
-                      <span className="text-[8px] font-black uppercase text-slate-500 tracking-wider block">Desglose Athletic IA</span>
+                      <span className="text-[8px] font-black uppercase text-slate-500 tracking-wider block">Desglose Indautxu 26-27</span>
                       <p className="font-mono text-slate-300 truncate" title={driveSyncResult.desglose?.fileName}>
                         {driveSyncResult.desglose?.fileName || 'Desglose PDF'}
                       </p>

@@ -487,7 +487,7 @@ function renderFooter(doc: jsPDF, pageNum: number, totalPages: number, clubName:
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(SZ_TINY);
   doc.setTextColor(MUTED_TEXT);
-  doc.text('SD INDAUTXU JUVENIL DH  ·  ATHLETIC CLUB IA', MARGIN, footerY);
+  doc.text('SD INDAUTXU JUVENIL DH  ·  TEMPORADA 26/27', MARGIN, footerY);
 
   const centerText = `RIVAL: ${clubName.toUpperCase()} · ${reportDate}`;
   const centerW = doc.getTextWidth(centerText);
@@ -553,7 +553,7 @@ export async function exportScoutingToPdf(config: ScoutingPdfConfig): Promise<vo
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(SZ_TINY);
   doc.setTextColor(MUTED_TEXT);
-  doc.text('DIVISIÓN DE HONOR JUVENIL  ·  ATHLETIC CLUB IA  ·  CUERPO TÉCNICO', MARGIN, ctx.y + 11);
+  doc.text('DIVISIÓN DE HONOR JUVENIL  ·  SD INDAUTXU  ·  CUERPO TÉCNICO', MARGIN, ctx.y + 11);
 
   // Escudo del rival en la esquina superior derecha si se cargó con éxito
   const logoSize = 16;

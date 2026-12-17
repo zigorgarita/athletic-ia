@@ -260,7 +260,7 @@ function renderFooter(doc: jsPDF, pageNum: number, totalPages: number): void {
   doc.setTextColor(LIGHT);
   doc.text(`Generado: ${dateStr}`, MARGIN, PAGE_H - 5);
   doc.text(
-    `Athletic Club Indautxu · Temporada 26/27 · Pág. ${pageNum} / ${totalPages}`,
+    `SD Indautxu Juvenil DH · Temporada 26/27 · Pág. ${pageNum} / ${totalPages}`,
     PAGE_W - MARGIN,
     PAGE_H - 5,
     { align: 'right' }
