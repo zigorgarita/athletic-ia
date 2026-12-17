@@ -151,7 +151,7 @@ export default function GuiaPage() {
           <div className="flex justify-center items-center gap-6 pt-4 text-xs font-mono text-slate-600">
             <span><strong>Nombre Oficial:</strong> APP INDAUTXU</span>
             <span>•</span>
-            <span><strong>URL de Acceso:</strong> https://athletic-ia.vercel.app</span>
+            <span><strong>URL de Acceso:</strong> https://indautxu-26-27.vercel.app</span>
           </div>
         </div>
 
@@ -242,7 +242,7 @@ function Capitulo2Content({ isPrint = false }: { isPrint?: boolean }) {
       <div className="space-y-3 text-xs">
         <h3 className="text-sm font-bold text-slate-100 print:text-slate-900">Acceso y Estructura</h3>
         <ul className="space-y-2 text-slate-400 print:text-slate-700">
-          <li>• <strong>URL de Acceso:</strong> <code className="text-[#CC0E21] bg-slate-950 px-2 py-0.5 rounded font-mono">https://athletic-ia.vercel.app</code></li>
+          <li>• <strong>URL de Acceso:</strong> <code className="text-[#CC0E21] bg-slate-950 px-2 py-0.5 rounded font-mono">https://indautxu-26-27.vercel.app</code></li>
           <li>• <strong>Menú Lateral / Inferior:</strong> Organiza las secciones principales de la app de forma responsiva (móviles y escritorio).</li>
         </ul>
       </div>
