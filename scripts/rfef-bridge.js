@@ -38,7 +38,6 @@ const ALLOWED_STATIC_ORIGINS = new Set([
   'http://localhost:3000',
   'http://127.0.0.1:3000',
   'https://athletic-ia.vercel.app',
-  'https://indautxu2026.vercel.app',
   'https://indautxu-26-27.vercel.app'
 ]);
 
